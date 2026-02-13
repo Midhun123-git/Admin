@@ -4,7 +4,7 @@ const DeliveryAgent = () => {
     const deli=[
         {id:"1",text1:'Total Agents',t2:"30"},
         {id:"1",text1:'Active Agents',t2:"20"},
-        {id:"1",text1:'Total Agents',t2:"95%"}
+        {id:"1",text1:'Total Agents',t2:"95"}
     ]
   return (
     <div className='w-[383px] h-[210px] bg-white 
