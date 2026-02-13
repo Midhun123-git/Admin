@@ -12,7 +12,7 @@ const GeneralReport = () => {
        
     ]
   return (
-    <div className='w-[353px] p-3  rounded-[12px]
+    <div className='w-full  lg:w-[353px] p-3  rounded-[12px]
     border bg-white flex flex-col gap-3
     '>
             <div className='flex justify-between p-3'>
