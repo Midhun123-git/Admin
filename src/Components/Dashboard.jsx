@@ -95,10 +95,9 @@ const Dashboard = () => {
           bg-white
           transition-transform duration-300
           
-          /*  Mobile Slide */
+         
           ${isOpen ? "translate-x-0" : "-translate-x-full"}
-          
-          /*  Desktop Always Visible */
+      
           md:translate-x-0
         `}
       >
