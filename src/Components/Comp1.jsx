@@ -33,7 +33,7 @@ const Comp1 = () => {
         },
         {
             id:"2",
-            bg:"#F9EEFC",
+            bg:"#FADDDA",
             iconbg:"#FF9489",
             icon:(
                 <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -54,11 +54,11 @@ const Comp1 = () => {
         },
     ]
   return (
-    <div className=' flex gap-3'>
+    <div className=' flex gap-3 '>
         {
             card.map((items)=>(
-<div className='w-[113px] bg-[#FFFBE2] 
-    rounded-2xl mt-5 ml-5 flex flex-col gap-3 p-2
+<div className='lg:w-[113px] 
+    rounded-2xl  flex flex-col gap-3 p-2
     '
     style={{backgroundColor:items.bg}}
     >
