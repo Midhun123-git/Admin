@@ -10,6 +10,7 @@ import Order from './Components/Order'
 import Inventory from './Components/Inventory'
 import OrderStatus from './Components/OrderStatus'
 import Sales from './Components/Sales'
+import Buttons from './Components/Buttons'
 const App = () => {
   return (
     <Routes>
@@ -23,6 +24,7 @@ const App = () => {
       <Route path='/Inventory' element={<Inventory/>}/>
       <Route path='/OrderStatus' element={<OrderStatus/>}/>
       <Route path='/Sales' element={<Sales/>}/>
+      <Route path='/Buttons' element={<Buttons/>}/>
     </Routes>
   )
 }
