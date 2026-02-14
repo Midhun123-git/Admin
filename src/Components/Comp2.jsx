@@ -29,7 +29,7 @@ const Comp2 = () => {
     return (
     <div className='w-full  items-center lg:w-[382px]
    rounded-2xl bg-white 
-    flex flex-col gap-4 p-2 border
+    flex flex-col gap-4 p-2 
     '>
             <div className='flex gap-2'>
             {date.map((items)=>(

@@ -8,7 +8,7 @@ const DeliveryAgent = () => {
     ]
   return (
     <div className='w-[383px] h-[210px] bg-white 
-    rounded-[12px] border flex flex-col gap-3 p-2 mt-2 
+    rounded-[12px] flex flex-col gap-3 p-2 mt-2 
     '>
          <div className='flex justify-between'>
                 <p className='font-medium text-[12px]'>Delivery Agents</p>

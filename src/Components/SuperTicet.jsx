@@ -5,7 +5,7 @@ const SuperTicet = () => {
     <div className='w-full lg:w-[353px] 
     
      bg-white rounded-2xl 
-     border flex flex-col gap-2 p-2'>
+ flex flex-col gap-2 p-2'>
             <div className='flex justify-between'>
           <p className='font-medium text-[12px]'>Support Tickets</p>
           <p className='font-bold text-[#27AE60] text-[12px]'>View All</p>

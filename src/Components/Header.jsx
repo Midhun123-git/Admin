@@ -6,7 +6,7 @@ import Profile from "../assets/Profile.jpg"
 const Header = () => {
   return (
 
-    <div className="w-full">
+    <div className="w-full ">
 
       {/* ===== DESKTOP ===== */}
       <div className="hidden lg:flex items-center justify-between w-full">
@@ -15,7 +15,7 @@ const Header = () => {
         <div className='flex gap-3'>
 
           <div className='flex gap-2 w-[117px] h-[40px]
-          rounded-3xl border p-2 items-center'>
+          rounded-3xl border p-2 items-center bg-white'>
             <div className='rounded-full flex items-center justify-center
             bg-[#FDF8E2] w-[32px] h-[32px]'>
               <FaPlus size={14} className='text-[#F39C12]' />
@@ -23,7 +23,7 @@ const Header = () => {
             <p className='font-medium text-[10px]'>Add Product</p>
           </div>
 
-          <div className='flex gap-2  h-[40px]
+          <div className='flex gap-2  bg-white  h-[40px]
           rounded-3xl border p-2 items-center'>
             <div className='rounded-full flex items-center justify-center
             bg-[#FDF8E2] w-[32px] h-[32px]'>
@@ -47,7 +47,7 @@ const Header = () => {
               type="text"
               placeholder="Search"
               className="w-full h-[40px] pl-12 pr-4 rounded-3xl 
-                         focus:outline-none "
+                         focus:outline-none  bg-white"
             />
 
           </div>
@@ -56,7 +56,7 @@ const Header = () => {
         {/* RIGHT */}
         <div className='flex gap-2 items-center'>
 
-          <div className='w-[44px] h-[44px]
+          <div className='w-[44px] h-[44px]   bg-white
           flex rounded-full items-center justify-center border'>
             <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M0 15.971C0 17.5681 1.22131 18.7894 2.81841 18.7894H15.971C17.5681 18.7894 18.7894 17.5681 18.7894 15.971V8.45524H0V15.971ZM15.971 1.87894H14.0921V0.939471C14.0921 0.375789 13.7163 0 13.1526 0C12.5889 0 12.2131 0.375789 12.2131 0.939471V1.87894H6.5763V0.939471C6.5763 0.375789 6.20051 0 5.63683 0C5.07315 0 4.69736 0.375789 4.69736 0.939471V1.87894H2.81841C1.22131 1.87894 0 3.10026 0 4.69736V6.5763H18.7894V4.69736C18.7894 3.10026 17.5681 1.87894 15.971 1.87894Z" fill="#3B3B3B"/>
@@ -64,7 +64,7 @@ const Header = () => {
 
           </div>
 
-          <div className='w-[44px] h-[44px]
+          <div className='w-[44px] h-[44px] bg-white
           flex rounded-full items-center justify-center border'>
             <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M0.0335881 14.6551C-0.204846 16.2549 0.859713 17.3646 2.16271 17.9178C7.15864 20.0409 14.1102 20.0409 19.1061 17.9178C20.4091 17.3646 21.4737 16.2537 21.2352 14.6551C21.0897 13.6716 20.3654 12.8533 19.8292 12.0535C19.1274 10.9931 19.058 9.8374 19.0569 8.60715C19.058 3.85371 15.2878 0 10.6344 0C5.98102 0 2.21084 3.85371 2.21084 8.60715C2.21084 9.8374 2.14144 10.9942 1.43845 12.0535C0.90337 12.8533 0.180231 13.6716 0.0335881 14.6551Z" fill="#3B3B3B"/>
@@ -73,7 +73,7 @@ const Header = () => {
 
           </div>
 
-          <div className='w-[44px] h-[44px]
+          <div className='w-[44px] h-[44px] bg-white
           flex rounded-full items-center justify-center border overflow-hidden'>
             <img
               src={Profile}

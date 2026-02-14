@@ -12,6 +12,7 @@ import OrderStatus from './Components/OrderStatus'
 import Sales from './Components/Sales'
 import Buttons from './Components/Buttons'
 import Header from './Components/Header'
+import Fullpage from './Pages/Fullpage'
 const App = () => {
   return (
     <Routes>
@@ -27,6 +28,7 @@ const App = () => {
       <Route path='/Sales' element={<Sales/>}/>
       <Route path='/Buttons' element={<Buttons/>}/>
       <Route path='/Header' element={<Header/>}/>
+      <Route path='/' element={<Fullpage/>}/>
     </Routes>
   )
 }

@@ -3,7 +3,7 @@ import React from 'react'
 const OrderStatus = () => {
   return (
     <div className='w-[396px] relative
-    border rounded-[12px] flex flex-col gap-3 p-3'>
+ rounded-[12px] flex flex-col gap-3 p-3 bg-white'>
             <p className='font-medium text-[12px]'>Order Status</p>
     <div  className='flex justify-between'>
             <div className="relative w-[150px] h-[150px]">
