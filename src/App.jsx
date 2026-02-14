@@ -7,6 +7,7 @@ import DeliveryAgent from './Components/DeliveryAgent'
 import GeneralReport from './Components/GeneralReport'
 import SuperTicet from './Components/SuperTicet'
 import Order from './Components/Order'
+import Inventory from './Components/Inventory'
 const App = () => {
   return (
     <Routes>
@@ -17,6 +18,7 @@ const App = () => {
       <Route path='/GeneralReport' element={<GeneralReport />}/>
       <Route path='/SuperTicet' element={< SuperTicet/>}/>
       <Route path='/Order' element={<Order/>}/>
+      <Route path='/Inventory' element={<Inventory/>}/>
     </Routes>
   )
 }
