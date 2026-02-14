@@ -13,7 +13,7 @@ const GeneralReport = () => {
     ]
   return (
     <div className='w-full  lg:w-[353px] p-3  rounded-[12px]
-    border bg-white flex flex-col gap-3
+    bg-white flex flex-col gap-3
     '>
             <div className='flex justify-between p-3'>
                     <p className='font-medium text-[12px]'>GENERATE REPORTS</p>

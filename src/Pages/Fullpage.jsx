@@ -20,14 +20,14 @@ const Fullpage = () => {
   
     <div className='flex-1 lg:ml-[250px] p-4 flex flex-col gap-4'>
   
-      <div className='fixed top-0 left-0 right-0 lg:left-[250px] bg-gray-100 z-10'>
+      <div className='fixed top-0 left-0 right-0 lg:left-[250px] bg-gray-100 z-10 p-9'>
         <Header />
       </div>
   
         
 
         {/* ===== TOP SECTION ===== */}
-        <div className='flex flex-col lg:flex-row gap-4 mt-25 lg:mt-12'>
+        <div className='flex flex-col lg:flex-row gap-4 mt-55 lg:mt-30'>
 
           {/* Column 1 */}
           <div className='flex flex-col gap-9 w-full'>

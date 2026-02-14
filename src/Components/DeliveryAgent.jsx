@@ -7,7 +7,7 @@ const DeliveryAgent = () => {
         {id:"1",text1:'Total Agents',t2:"95"}
     ]
   return (
-    <div className='w-[383px] h-[210px] bg-white 
+    <div className='w-full  bg-white 
     rounded-[12px] flex flex-col gap-3 p-2 mt-2 
     '>
          <div className='flex justify-between'>
@@ -15,10 +15,10 @@ const DeliveryAgent = () => {
                 <p className='text-[#27AE60] font-bold text-[14px]'>View all</p>
          </div>
 {deli.map((items)=>(
-    <div className='w-[365px]  h-[43px] bg-[#27AE6017]
+    <div className='w-full lg:w-[365px]   bg-[#27AE6017]
          rounded-[10px] items-center p-2
          '>
-                 <div className='flex justify-between'>
+                 <div className='flex justify-between '>
                                   <p className='text-[#27AE60] font-medium'>{items.text1}</p>
                                   <p>{items.t2}</p>
                  </div>
